@@ -502,8 +502,7 @@ select {
 }
 
 .booking-form input,
-.booking-form select,
-.booking-form textarea {
+.booking-form select {
   width: 100%;
   min-height: 48px;
   padding: 0 14px;
@@ -514,16 +513,8 @@ select {
   outline: none;
 }
 
-.booking-form textarea {
-  min-height: 96px;
-  padding: 14px;
-  line-height: 1.5;
-  resize: vertical;
-}
-
 .booking-form input:focus,
-.booking-form select:focus,
-.booking-form textarea:focus {
+.booking-form select:focus {
   border-color: var(--teal);
   box-shadow: 0 0 0 3px rgba(24, 169, 159, 0.16);
 }

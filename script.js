@@ -18,8 +18,6 @@ bookingForm.addEventListener("submit", (event) => {
   const pet = data.get("pet");
   const plan = data.get("plan");
   const time = data.get("time");
-  const note = data.get("note").trim();
-  const noteText = note ? `备注：${note}。` : "";
 
-  message.textContent = `${name}，已生成 ${pet} 的“${plan}”预约摘要，期望到店时间：${time}。${noteText}`;
+  message.textContent = `${name}，已生成 ${pet} 的“${plan}”预约摘要，期望到店时间：${time}。`;
 });
