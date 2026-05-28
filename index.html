@@ -204,8 +204,16 @@
             </select>
           </label>
           <label>
-            到店时间
-            <input type="text" name="time" placeholder="例如：今天 15:30" required />
+            期望到店时间
+            <input type="text" name="time" placeholder="例如：今天 15:30 / 周六上午" required />
+          </label>
+          <label>
+            备注
+            <textarea
+              name="note"
+              rows="3"
+              placeholder="例如：怕吹风 / 皮肤敏感 / 到店前电话联系"
+            ></textarea>
           </label>
           <button class="btn primary form-submit" type="submit">生成预约摘要</button>
           <p class="form-message" role="status" aria-live="polite"></p>
