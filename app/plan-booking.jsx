@@ -38,8 +38,10 @@ export default function PlanBooking() {
     const pet = data.get("pet");
     const plan = data.get("plan");
     const time = data.get("time");
+    const note = data.get("note")?.toString().trim();
+    const noteText = note ? `备注：${note}。` : "";
 
-    setMessage(`${name}，已生成 ${pet} 的“${plan}”预约摘要，期望到店时间：${time}。`);
+    setMessage(`${name}，已生成 ${pet} 的“${plan}”预约摘要，期望到店时间：${time}。${noteText}`);
   }
 
   return (
@@ -119,6 +121,14 @@ export default function PlanBooking() {
           <label>
             期望到店时间
             <input type="text" name="time" placeholder="例如：今天 15:30 / 周六上午" required />
+          </label>
+          <label>
+            备注
+            <textarea
+              name="note"
+              rows={3}
+              placeholder="例如：怕吹风 / 皮肤敏感 / 到店前电话联系"
+            />
           </label>
           <button className="btn primary form-submit" type="submit">
             生成预约摘要

@@ -97,13 +97,13 @@ export default function Home() {
   return (
     <>
       <header className="site-header" aria-label="主导航">
-        <a className="brand" href="#top" aria-label="泡泡爪宠物洗护首页">
+        <a className="brand" href="#top" aria-label="泡泡猫爪宠物洗护首页">
           <span className="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24">
               <path d="M6.5 10.5c-1.5 0-2.7-1.4-2.7-3.1s1.2-3.1 2.7-3.1 2.7 1.4 2.7 3.1-1.2 3.1-2.7 3.1Zm11 0c-1.5 0-2.7-1.4-2.7-3.1s1.2-3.1 2.7-3.1 2.7 1.4 2.7 3.1-1.2 3.1-2.7 3.1ZM8.7 19.7c-2.1 0-3.8-1.2-3.8-3 0-1.1.6-2 1.7-2.6.7-.4 1.2-.9 1.7-1.6.9-1.2 2.1-2 3.7-2s2.8.8 3.7 2c.5.7 1 1.2 1.7 1.6 1.1.6 1.7 1.5 1.7 2.6 0 1.8-1.7 3-3.8 3H8.7Z" />
             </svg>
           </span>
-          泡泡爪
+          泡泡猫爪
         </a>
         <nav className="nav-links" aria-label="页面导航">
           <a href="#services">服务</a>
@@ -216,7 +216,7 @@ export default function Home() {
       </main>
 
       <footer className="site-footer">
-        <span>泡泡爪宠物洗护</span>
+        <span>泡泡猫爪宠物洗护</span>
         <a href="#top">回到顶部</a>
       </footer>
     </>
