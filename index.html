@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>宠物洗护到店预约</title>
+    <meta
+      name="description"
+      content="宠物洗护单页，展示洗澡、美容、SPA、套餐、流程和预约表单。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="泡泡爪宠物洗护首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M6.5 10.5c-1.5 0-2.7-1.4-2.7-3.1s1.2-3.1 2.7-3.1 2.7 1.4 2.7 3.1-1.2 3.1-2.7 3.1Zm11 0c-1.5 0-2.7-1.4-2.7-3.1s1.2-3.1 2.7-3.1 2.7 1.4 2.7 3.1-1.2 3.1-2.7 3.1ZM8.7 19.7c-2.1 0-3.8-1.2-3.8-3 0-1.1.6-2 1.7-2.6.7-.4 1.2-.9 1.7-1.6.9-1.2 2.1-2 3.7-2s2.8.8 3.7 2c.5.7 1 1.2 1.7 1.6 1.1.6 1.7 1.5 1.7 2.6 0 1.8-1.7 3-3.8 3H8.7Z" />
+          </svg>
+        </span>
+        泡泡爪
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#services">服务</a>
+        <a href="#plans">套餐</a>
+        <a href="#process">流程</a>
+        <a href="#booking">预约</a>
+      </nav>
+      <a class="header-cta" href="#booking">立即预约</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-art" src="./assets/hero-grooming.svg" alt="" />
+        <div class="hero-copy">
+          <h1 id="hero-title"><span>宠物洗护到店</span><span>预约</span></h1>
+          <p>
+            温和清洁、基础美容、皮毛护理一次搞定。透明套餐、独立消毒、洗前先沟通，让毛孩子舒服变干净。
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#booking">预约今日洗护</a>
+            <a class="btn ghost" href="#plans">查看套餐</a>
+          </div>
+        </div>
+        <div class="hero-note" aria-label="营业信息">
+          <strong>今日可约</strong>
+          <span>10:00 - 20:30</span>
+        </div>
+      </section>
+
+      <section class="quick-strip" aria-label="服务承诺">
+        <div>
+          <strong>1宠1消毒</strong>
+          <span>浴缸、工具、毛巾分区处理</span>
+        </div>
+        <div>
+          <strong>先评估后洗护</strong>
+          <span>皮肤、毛结、耳眼情况先确认</span>
+        </div>
+        <div>
+          <strong>洗护可视</strong>
+          <span>开放窗口，进度随时可问</span>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-head">
+          <h2>常用洗护服务</h2>
+          <p>按体型、毛量和皮肤状态匹配产品，不硬推不加价。</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="icon" aria-hidden="true">洗</span>
+            <h3>基础香波浴</h3>
+            <p>清洁、护毛、吹干、脚底毛修整，适合日常养护。</p>
+          </article>
+          <article class="service-card">
+            <span class="icon" aria-hidden="true">剪</span>
+            <h3>精修美容</h3>
+            <p>脸型、圆脚、腹底、尾部造型，保留宠物原本可爱感。</p>
+          </article>
+          <article class="service-card">
+            <span class="icon" aria-hidden="true">护</span>
+            <h3>皮毛护理</h3>
+            <p>干燥、打结、换毛期专用护理，减少静电和毛躁。</p>
+          </article>
+          <article class="service-card">
+            <span class="icon" aria-hidden="true">净</span>
+            <h3>耳眼口爪</h3>
+            <p>耳道清洁、眼周护理、剪甲磨甲、口腔清新。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section plans" id="plans">
+        <div class="section-head">
+          <h2>洗护套餐</h2>
+          <p>价格可直接展示给顾客，按门店实际情况替换即可。</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan-card">
+            <h3>小型犬基础洗护</h3>
+            <p class="price">¥88 起</p>
+            <ul>
+              <li>香波浴、吹干、梳理</li>
+              <li>剪甲、脚底毛、耳眼清洁</li>
+              <li>约 60 分钟</li>
+            </ul>
+            <button class="select-plan" type="button" data-plan="小型犬基础洗护">选这个</button>
+          </article>
+          <article class="plan-card featured">
+            <h3>中大型犬深度洗护</h3>
+            <p class="price">¥168 起</p>
+            <ul>
+              <li>深层清洁、护毛素护理</li>
+              <li>开结梳理、除浮毛</li>
+              <li>约 90 分钟</li>
+            </ul>
+            <button class="select-plan" type="button" data-plan="中大型犬深度洗护">选这个</button>
+          </article>
+          <article class="plan-card">
+            <h3>猫咪温和洗护</h3>
+            <p class="price">¥198 起</p>
+            <ul>
+              <li>低刺激清洁、安抚式吹干</li>
+              <li>剪甲、耳眼护理</li>
+              <li>约 90 分钟</li>
+            </ul>
+            <button class="select-plan" type="button" data-plan="猫咪温和洗护">选这个</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process" id="process">
+        <div class="section-head">
+          <h2>到店流程</h2>
+          <p>让主人知道每一步发生什么，减少等待时的焦虑。</p>
+        </div>
+        <div class="timeline">
+          <div class="step">
+            <span>01</span>
+            <h3>洗前沟通</h3>
+            <p>确认宠物性格、皮肤状态、毛结和特殊禁忌。</p>
+          </div>
+          <div class="step">
+            <span>02</span>
+            <h3>分区洗护</h3>
+            <p>先梳后洗，耳眼口爪独立护理，工具用后消毒。</p>
+          </div>
+          <div class="step">
+            <span>03</span>
+            <h3>吹干精修</h3>
+            <p>低噪吹干，按套餐完成圆脚、腹底和局部修剪。</p>
+          </div>
+          <div class="step">
+            <span>04</span>
+            <h3>交付反馈</h3>
+            <p>说明护理情况，提醒居家清洁和下次洗护时间。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section proof">
+        <div class="quote">
+          <p>“我家狗胆子小，店员会先陪它适应环境。洗完毛很蓬，脚底也修得干净。”</p>
+          <span>附近住户 李女士</span>
+        </div>
+        <div class="stats" aria-label="门店数据">
+          <div><strong>4.9</strong><span>顾客评分</span></div>
+          <div><strong>30+</strong><span>洗护项目</span></div>
+          <div><strong>6年</strong><span>宠物护理经验</span></div>
+        </div>
+      </section>
+
+      <section class="section booking" id="booking">
+        <div class="booking-info">
+          <h2>预约一次轻松洗护</h2>
+          <p>
+            填好信息后页面会本地显示预约摘要，不会真的发送。接入门店微信、电话或表单系统后即可上线使用。
+          </p>
+          <div class="contact-list">
+            <p><strong>地址</strong> 上海市静安区示例路 88 号</p>
+            <p><strong>电话</strong> 021-8888 6611</p>
+            <p><strong>营业</strong> 周一至周日 10:00 - 20:30</p>
+          </div>
+        </div>
+        <form class="booking-form" aria-label="预约表单">
+          <label>
+            主人称呼
+            <input type="text" name="name" placeholder="例如：陈女士" required />
+          </label>
+          <label>
+            宠物信息
+            <input type="text" name="pet" placeholder="例如：比熊 / 5kg" required />
+          </label>
+          <label>
+            想预约的套餐
+            <select name="plan" required>
+              <option value="">请选择</option>
+              <option>小型犬基础洗护</option>
+              <option>中大型犬深度洗护</option>
+              <option>猫咪温和洗护</option>
+              <option>先到店评估</option>
+            </select>
+          </label>
+          <label>
+            到店时间
+            <input type="text" name="time" placeholder="例如：今天 15:30" required />
+          </label>
+          <button class="btn primary form-submit" type="submit">生成预约摘要</button>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>泡泡爪宠物洗护</span>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
